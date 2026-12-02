@@ -10,7 +10,7 @@
   <meta property="og:type" content="website" />
 
   <meta name="theme-color" content="#102631" />
-  <meta name="app-version" content="mumu3-20261022-r1" />
+  <meta name="app-version" content="mumu3-20261202-r1" />
   <meta property="og:url" content="https://soccer3-plum.vercel.app/" />
   <meta property="og:image" content="https://soccer3-plum.vercel.app/public/og-stadium-v1.jpg" />
   <meta property="og:image:width" content="1200" /><meta property="og:image:height" content="675" />
@@ -24,6 +24,11 @@
   <script src="public/vendor/confetti-1.9.3.min.js"></script>
 
   <style>
+    .landing-updates { width: min(100%, 390px); margin: 14px 0 0; padding: 0 12px; border: 1px solid var(--card-border); border-radius: 12px; background: #102631e8; color: var(--ink); font-size: 13px; }
+    .landing-updates summary { min-height: 44px; padding: 12px 0; color: var(--trophy); font-weight: 700; cursor: pointer; }
+    .landing-updates summary:focus-visible { outline: 2px solid var(--trophy); outline-offset: 2px; }
+    .landing-updates ul { margin: 0; padding: 0 0 12px 18px; list-style: disc; line-height: 1.6; }
+
     /* ===== 무무월드컵 스타디움 디자인 토큰 ===== */
     :root {
       --trophy:        #FFC633; /* 트로피 옐로우 — 메인 CTA */
@@ -535,6 +540,10 @@
             <p>키커의 한 방, 골키퍼의 한 수.<br>우리 반의 월드컵이 지금 시작됩니다.</p>
             <button id="btn-start" class="start3d btn-press">대결 시작 <span>↗</span></button>
             <div class="hero-meta"><span>● 같은 기기 2인</span><span>각 5번의 킥</span><span>터치 · 키보드</span></div>
+            <details class="landing-updates">
+              <summary>업데이트 내역 · <time datetime="2026-12-02">2026.12.02</time></summary>
+              <ul><li>첫 화면에서 최근 업데이트 날짜와 내역을 볼 수 있어요.</li><li><time datetime="2026-10-22">2026.10.22</time> · 3D 승부차기 경기와 새 경기장 첫 화면을 추가했어요.</li></ul>
+            </details>
             <div class="landing-actions"><button id="btn-share">↗ 공유하기</button><button id="btn-install">＋ 홈화면 설치</button><button id="btn-landing-fullscreen">⛶ 전체화면</button></div>
           </div>
           <div class="hero-art" aria-label="조명이 켜진 경기장에서 키커와 골키퍼가 맞서는 승부차기 장면"><span class="live3d"><i></i> MUMU STADIUM</span></div>
